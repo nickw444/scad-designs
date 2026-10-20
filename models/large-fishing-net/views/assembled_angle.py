@@ -1,4 +1,4 @@
-"""Angled view showing the flat quadrant joints and handle saddle."""
+"""Angled view showing the pear rim joints and handle clamp."""
 
 import sys
 from pathlib import Path

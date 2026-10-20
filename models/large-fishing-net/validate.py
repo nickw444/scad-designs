@@ -1,10 +1,10 @@
-"""Check frame and both TPU net options."""
+"""Check the pear frame, fixed handle, and TPU hex net."""
 
 from math import hypot, pi, sin, sqrt
 from pathlib import Path
 
 import trimesh
-from build123d import Align, Box, Plane, Pos, section
+from build123d import Align, Box, Pos
 
 from design import (BUILD_LIMIT, HANDLE_KEY_FIT, HANDLE_KEY_LENGTH,
                     all_part_names, handle_end_extension, handle_extension,
@@ -19,14 +19,6 @@ from hex_net import (BOTTOM_DIAMETER, BOTTOM_SIDE, EDGE_RIB, EYE_BORE,
                      PANEL_COUNT, STRAND, THICKNESS, TOP_EYE_POSITIONS,
                      WALL_BOTTOM_WIDTH, WALL_TOP_WIDTH, WALL_TOP_Y, bottom_outline,
                      eye_positions, mesh_paths, wall_outline)
-from validate_slit import check as check_slit_net
-from telescopic import (COUPON_HEIGHT, COUPON_SOURCE_START,
-                        HEIGHT as TELESCOPE_HEIGHT, PRINT_GAP, RADII,
-                        SOCKET_PLUG_RADIUS, STAGE_COUNT, TAPER_DROP,
-                        TAPER_END, TAPER_LENGTH, TAPER_SLOPE, TAPER_START, TRAVEL,
-                        handle as telescopic_handle, socket as telescopic_socket,
-                        taper_coupon, tube)
-from telescopic_assembly import make_assembly as make_telescopic_assembly
 from fasteners import (M3_BOLT_LENGTH, M3_CLEARANCE_RADIUS,
                        M3_COUNTERBORE_RADIUS, M3_INSERT_PILOT_DEPTH,
                        M3_INSERT_PILOT_RADIUS)
@@ -37,9 +29,7 @@ from socket_clamp import (CHANNEL_FLOOR_Z, CLAMP_HEIGHT, HEAD_HALF_WIDTH,
 def check_parts():
     parts = {name: make_part(name) for name in all_part_names()}
     for name, part in parts.items():
-        expected = (STAGE_COUNT if name == "telescopic-handle" else
-                    2 if name in ("telescopic-taper-coupon",
-                                  "net-hex-wall-pair") else 1)
+        expected = 2 if name == "net-hex-wall-pair" else 1
         assert part.is_valid and len(part.solids()) == expected, name
         printable = print_oriented(name, part)
         box = printable.bounding_box()
@@ -104,9 +94,7 @@ def check_parts():
     assert {path.stem for path in build.glob("*.stl")} == set(all_part_names())
     for name in all_part_names():
         mesh = trimesh.load(build / f"{name}.stl", force="mesh")
-        expected = (STAGE_COUNT if name == "telescopic-handle" else
-                    2 if name in ("telescopic-taper-coupon",
-                                  "net-hex-wall-pair") else 1)
+        expected = 2 if name == "net-hex-wall-pair" else 1
         assert mesh.is_watertight and mesh.body_count == expected, name
     return parts
 
@@ -207,108 +195,9 @@ def check_frame_assembly():
         assert stem.is_inside((side * 10, -192, 9.5))
 
 
-def check_telescopic_option():
-    stages = [tube(i) for i in range(STAGE_COUNT)]
-    nested = telescopic_handle()
-    assert len(nested.solids()) == STAGE_COUNT == 3
-    assert abs(nested.bounding_box().size.Z - TELESCOPE_HEIGHT) < 1e-6
-    assert TELESCOPE_HEIGHT == 250 and nested.bounding_box().size.X < 50
-    assert TAPER_LENGTH == 60 and TAPER_END == 234 and TRAVEL == 166
-    assert PRINT_GAP == 0.55 and TAPER_DROP == 0.46
-    for index in range(STAGE_COUNT - 1):
-        bore = RADII[index] - 1.8
-        mouth = bore - PRINT_GAP - TAPER_SLOPE * (TELESCOPE_HEIGHT - TAPER_START)
-        assert mouth - RADII[index + 1] > 0.5
-
-    # The parent taper continues sixteen millimetres past nominal contact,
-    # allowing a gradual friction fit without an abrupt upper lip.
-    cut = section(stages[0], section_by=Plane.XZ)
-    taper_edges = []
-    for edge in cut.edges():
-        vertices = edge.vertices()
-        if len(vertices) != 2:
-            continue
-        a, b = vertices
-        if (a.X > 0 and b.X > 0 and
-                abs(a.Z - b.Z) > 75.9 and abs(a.Z - b.Z) < 76.1 and
-                abs(a.X - b.X) > 0.57 and abs(a.X - b.X) < 0.60):
-            taper_edges.append(edge)
-    assert taper_edges
-    # Print-in-place clearance is preserved; extraction increases contact
-    # continuously along the matching taper. The lower lip and tapered mouth
-    # retain the stage.
-    for outer, inner in zip(stages[:-1], stages[1:]):
-        assert outer.intersect(inner) is None
-        assert outer.intersect(Pos(0, 0, TRAVEL - 0.5) * inner) is None
-        assert outer.intersect(Pos(0, 0, TRAVEL) * inner) is None
-        early = outer.intersect(Pos(0, 0, TRAVEL + 0.2) * inner)
-        deeper = outer.intersect(Pos(0, 0, TRAVEL + 0.5) * inner)
-        assert early is not None and deeper is not None
-        assert sum(s.volume for s in deeper) > 2 * sum(s.volume for s in early)
-        assert outer.intersect(Pos(0, 0, -8) * inner) is not None
-
-    coupon_outer, coupon_inner = taper_coupon().solids()
-    assert coupon_outer.intersect(coupon_inner) is None
-    assert COUPON_HEIGHT == 146
-    assert coupon_outer.intersect(
-        Pos(0, 0, TRAVEL - COUPON_SOURCE_START) * coupon_inner) is None
-    assert coupon_outer.intersect(
-        Pos(0, 0, TRAVEL - COUPON_SOURCE_START + 0.2) * coupon_inner) is not None
-
-    # Check the exported STL, since a mesh can preserve separate bodies yet
-    # leave a gap too small for the slicer to keep open.
-    coupon_mesh = trimesh.load(
-        Path(__file__).parent / "build/telescopic-taper-coupon.stl",
-        force="mesh")
-    parent_mesh, child_mesh = sorted(
-        coupon_mesh.split(), key=lambda body: body.extents[0], reverse=True)
-    for half_mm_layer in range(1, 292):
-        z = half_mm_layer / 2
-        parent_cut = parent_mesh.section(
-            plane_origin=(0, 0, z), plane_normal=(0, 0, 1))
-        child_cut = child_mesh.section(
-            plane_origin=(0, 0, z), plane_normal=(0, 0, 1))
-        parent_bore = min(hypot(x, y) for x, y, _ in parent_cut.vertices)
-        child_outside = max(hypot(x, y) for x, y, _ in child_cut.vertices)
-        assert parent_bore - child_outside >= 0.45, (z, parent_bore, child_outside)
-
-    # The shared socket and its octagonal receiver retain their fit.
-    assert stages[-1].is_inside((0, 10.5, 220))
-    assert not stages[-1].is_inside((0, 10.5, 100))
-    flat_socket = telescopic_socket()
-    socket_box = flat_socket.bounding_box()
-    assert abs((RADII[-1] - 1.8) - SOCKET_PLUG_RADIUS - 0.15) < 1e-6
-    assert abs(socket_box.min.Z) < 1e-6
-    assert abs(socket_box.size.Y - 112) < 1e-6
-    assert abs(socket_box.size.Z - CLAMP_HEIGHT) < 1e-6
-    assert all(flat_socket.is_inside((0, y, 0.2))
-               for y in (10, 55, 70, 80, 90, 110))
-    assert flat_socket.is_inside((0, 80, 21.5))
-    assert not flat_socket.is_inside((0, 80, 24.5))
-    assert not flat_socket.is_inside((10, 80, 18))
-    assert flat_socket.is_inside((10, 80, 20))
-    assert not flat_socket.is_inside((10, 90, 0.5))
-    assert flat_socket.is_inside((10, 90, 21.5))
-
-    assembled = make_telescopic_assembly()
-    pieces = {item.name: item.shape for item in assembled.components}
-    socket = pieces["telescopic-socket"]
-    for name in ("frame-pear-00", f"frame-pear-{SEGMENTS-1:02d}"):
-        assert pieces[name].intersect(socket) is None, name
-    for index in range(STAGE_COUNT - 1):
-        outer = pieces[f"telescopic-stage-{index}"]
-        inner = pieces[f"telescopic-stage-{index + 1}"]
-        assert outer.intersect(inner) is None, index
-    assert pieces[f"telescopic-stage-{STAGE_COUNT - 1}"].intersect(socket) is None
-    reach = -pieces["telescopic-stage-0"].bounding_box().min.Y - 150
-    assert 655 < reach < 670, reach
-
-
 if __name__ == "__main__":
     parts = check_parts()
     check_hex_net()
-    check_slit_net(parts)
     check_frame_assembly()
-    check_telescopic_option()
-    print(f"Validated {len(all_part_names())} printable parts and coupons, STL bodies, "
-          "reinforced eyes, rigid assembly, and telescopic option.")
+    print(f"Validated {len(all_part_names())} printable parts, STL bodies, "
+          "reinforced eyes, and rigid assembly.")

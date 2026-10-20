@@ -5,7 +5,6 @@ from pathlib import Path
 
 from build123d import export_stl
 from design import BUILD_LIMIT, all_part_names, make_part, print_oriented
-from telescopic import STAGE_COUNT
 
 
 def main():
@@ -21,16 +20,14 @@ def main():
     for name in names:
         print(f"Building {name}...", flush=True)
         part = print_oriented(name, make_part(name))
-        expected_solids = (STAGE_COUNT if name == "telescopic-handle" else
-                           2 if name in ("telescopic-taper-coupon",
-                                         "net-hex-wall-pair") else 1)
+        expected_solids = 2 if name == "net-hex-wall-pair" else 1
         if not part.is_valid or len(part.solids()) != expected_solids:
             raise ValueError(f"{name}: expected {expected_solids} valid solids")
         size = part.bounding_box().size
         spans = (size.X, size.Y, size.Z)
         if any(d > BUILD_LIMIT for d in spans):
             raise ValueError(f"{name}: exceeds {BUILD_LIMIT} mm build envelope: {spans}")
-        fine = name.startswith(("net-hex-", "slot-", "telescopic-"))
+        fine = name.startswith("net-hex-")
         export_stl(part, str(target / f"{name}.stl"),
                    tolerance=0.025 if fine else 0.07,
                    angular_tolerance=0.07 if fine else 0.15)

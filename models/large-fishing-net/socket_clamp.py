@@ -1,4 +1,4 @@
-"""Shared flat-print frame clamp for both handle options.
+"""Flat-print frame clamp for the fixed handle.
 
 The clamp's mouth points toward +Y.  Its local Y range is 0..49 mm and its
 flat underside is Z=0; each handle adds its own shaft behind this solid.
