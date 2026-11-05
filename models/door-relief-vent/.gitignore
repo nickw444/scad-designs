@@ -1,0 +1,3 @@
+build/custom/
+# Saved CFD fields (13 MB); regenerate with aero.py --bore
+build/reports/flow/

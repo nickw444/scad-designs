@@ -1,0 +1,172 @@
+[
+  {
+    "name": "original (30 deg, p10, square)",
+    "pitch_mm": 10.0,
+    "angle_deg": 30.0,
+    "edge": "square",
+    "normal_gap_mm": 7.46,
+    "k_louvre_bore_40cells": 5.045,
+    "system": {
+      "k_total_bore": 5.675,
+      "k_louvre_bore": 3.944,
+      "k_entry": 0.5,
+      "k_lip_contraction": 0.077,
+      "k_exit": 1.153,
+      "v_bore_ms": 1.449,
+      "pressure_drop_pa": 7.15,
+      "louvre_share_pa": 4.97,
+      "delivered_m3h": 214.9,
+      "loss_vs_free_air": 0.0406
+    }
+  },
+  {
+    "name": "25 deg, max pitch",
+    "pitch_mm": 8.3,
+    "angle_deg": 25.0,
+    "edge": "square",
+    "normal_gap_mm": 6.32,
+    "k_louvre_bore_40cells": 2.921,
+    "system": {
+      "k_total_bore": 4.014,
+      "k_louvre_bore": 2.283,
+      "k_entry": 0.5,
+      "k_lip_contraction": 0.077,
+      "k_exit": 1.153,
+      "v_bore_ms": 1.449,
+      "pressure_drop_pa": 5.06,
+      "louvre_share_pa": 2.88,
+      "delivered_m3h": 217.4,
+      "loss_vs_free_air": 0.0294
+    }
+  },
+  {
+    "name": "35 deg, max pitch",
+    "pitch_mm": 12.2,
+    "angle_deg": 35.0,
+    "edge": "square",
+    "normal_gap_mm": 8.79,
+    "k_louvre_bore_40cells": 7.846,
+    "system": {
+      "k_total_bore": 7.865,
+      "k_louvre_bore": 6.134,
+      "k_entry": 0.5,
+      "k_lip_contraction": 0.077,
+      "k_exit": 1.153,
+      "v_bore_ms": 1.449,
+      "pressure_drop_pa": 9.91,
+      "louvre_share_pa": 7.73,
+      "delivered_m3h": 211.6,
+      "loss_vs_free_air": 0.0556
+    }
+  },
+  {
+    "name": "40 deg, max pitch",
+    "pitch_mm": 14.6,
+    "error": "LBM diverged; raise nu or lower u_target"
+  },
+  {
+    "name": "45 deg, max pitch",
+    "pitch_mm": 17.3,
+    "error": "LBM diverged; raise nu or lower u_target"
+  },
+  {
+    "name": "30 deg, round edges",
+    "pitch_mm": 9.4,
+    "angle_deg": 30.0,
+    "edge": "round",
+    "normal_gap_mm": 6.94,
+    "k_louvre_bore_40cells": 3.563,
+    "system": {
+      "k_total_bore": 4.516,
+      "k_louvre_bore": 2.785,
+      "k_entry": 0.5,
+      "k_lip_contraction": 0.077,
+      "k_exit": 1.153,
+      "v_bore_ms": 1.449,
+      "pressure_drop_pa": 5.69,
+      "louvre_share_pa": 3.51,
+      "delivered_m3h": 216.6,
+      "loss_vs_free_air": 0.0329
+    }
+  },
+  {
+    "name": "20 deg, max pitch",
+    "pitch_mm": 6.6,
+    "angle_deg": 20.0,
+    "edge": "square",
+    "normal_gap_mm": 5.0,
+    "k_louvre_bore_40cells": 1.901,
+    "system": {
+      "k_total_bore": 3.217,
+      "k_louvre_bore": 1.486,
+      "k_entry": 0.5,
+      "k_lip_contraction": 0.077,
+      "k_exit": 1.153,
+      "v_bore_ms": 1.449,
+      "pressure_drop_pa": 4.05,
+      "louvre_share_pa": 1.87,
+      "delivered_m3h": 218.7,
+      "loss_vs_free_air": 0.0238
+    }
+  },
+  {
+    "name": "25 deg, round edges",
+    "pitch_mm": 7.7,
+    "angle_deg": 25.0,
+    "edge": "round",
+    "normal_gap_mm": 5.78,
+    "k_louvre_bore_40cells": 2.214,
+    "system": {
+      "k_total_bore": 3.462,
+      "k_louvre_bore": 1.731,
+      "k_entry": 0.5,
+      "k_lip_contraction": 0.077,
+      "k_exit": 1.153,
+      "v_bore_ms": 1.449,
+      "pressure_drop_pa": 4.36,
+      "louvre_share_pa": 2.18,
+      "delivered_m3h": 218.3,
+      "loss_vs_free_air": 0.0256
+    }
+  },
+  {
+    "name": "20 deg, round edges",
+    "pitch_mm": 6.1,
+    "angle_deg": 20.0,
+    "edge": "round",
+    "normal_gap_mm": 4.53,
+    "k_louvre_bore_40cells": 1.544,
+    "system": {
+      "k_total_bore": 2.938,
+      "k_louvre_bore": 1.207,
+      "k_entry": 0.5,
+      "k_lip_contraction": 0.077,
+      "k_exit": 1.153,
+      "v_bore_ms": 1.449,
+      "pressure_drop_pa": 3.7,
+      "louvre_share_pa": 1.52,
+      "delivered_m3h": 219.1,
+      "loss_vs_free_air": 0.0219
+    }
+  },
+  {
+    "name": "current (25 deg, round)",
+    "pitch_mm": 7.7,
+    "angle_deg": 25.0,
+    "edge": "round",
+    "normal_gap_mm": 5.78,
+    "k_louvre_bore_40cells": 2.214,
+    "system": {
+      "k_total_bore": 3.462,
+      "k_louvre_bore": 1.731,
+      "k_entry": 0.5,
+      "k_lip_contraction": 0.077,
+      "k_exit": 1.153,
+      "v_bore_ms": 1.449,
+      "pressure_drop_pa": 4.36,
+      "louvre_share_pa": 2.18,
+      "delivered_m3h": 218.3,
+      "loss_vs_free_air": 0.0256
+    }
+  }
+]

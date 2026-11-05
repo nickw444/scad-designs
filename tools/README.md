@@ -11,6 +11,16 @@ These scripts are general purpose and independent of any one model.
 - `cad_render_shaded.py`: color shaded orthographic PNGs from native build123d assembly components. It tessellates the B-reps and uses a CPU depth buffer, so the camera views can regenerate without a GPU or window server. Its `render_assembly()` entry point accepts an assembly with named components and preserves separate part colors.
 - `cad_geometry.py`: small build123d construction helpers for rounded and rectangular prisms, cylinders, cones, XZ extrusions, and radial profiles. Dimensions are in millimetres; Z extents are absolute.
 - `cad_view_helpers.py`: writes assembly PNGs, exact section SVGs, and annotated drawing SVGs beside their defining scripts. Pass native assemblies, shapes, and `SectionDrawing` values; keep each model's part selection and colours in that model.
+- `cad_printability.py`: layer-by-layer FDM support analysis of an STL (or trimesh) in print orientation.
+  - It slices at mid-layer heights and rasterises each layer.
+  - It drops features narrower than one extrusion line, since a slicer cannot print them.
+  - It classifies unsupported material as islands (need support), bridges (anchored on two or more sides; span measured) or cantilevers (reach measured).
+  - With `--png` it draws a plan-view support map.
+  - It needs NumPy, SciPy, Pillow and trimesh only.
+- `lbm2d.py`: small 2D lattice-Boltzmann (D2Q9, TRT, optional Smagorinsky LES) solver for loss coefficients.
+  - `solve()` is an inlet/outlet channel. Its boundaries reflect acoustics, so use it for laminar validation.
+  - `solve_periodic()` is body-force driven and fully periodic, so nothing reflects. Its loss per period is force × length.
+  - Both are validated against plane Poiseuille flow, within 1–3.5 % once converged.
 - `cad_assembly.py`: named, placed `Component` solids and an `Assembly` container with `compound()` and `get()` helpers. Components stay separate rather than being fused.
 
 For Python imports, add this directory to `sys.path` or your project environment. A model can use `from cad_geometry import rounded_prism` and `from cad_view_helpers import section_view`. A shaded assembly provides `.components`; each component provides `.shape` and `.part_name` or `.name`. Pass `palette={"part-name": "#rrggbb"}` to `assembly_view()` for project colours. Components may alternatively supply a `color` attribute. Unspecified colours use a neutral blue.

@@ -1,0 +1,762 @@
+{
+  "parameters": {
+    "cutout_width": 233.0,
+    "cutout_height": 100.0,
+    "vents_in_parallel": 2,
+    "cutout_corner_radius": 5.0,
+    "door_thickness_min": 33.0,
+    "door_thickness_max": 45.0,
+    "door_thickness": 35.0,
+    "cut_clearance": 1.0,
+    "flange_overlap": 10.0,
+    "flange_corner_radius": 6.0,
+    "face_flange_thickness": 3.0,
+    "trim_flange_thickness": 3.0,
+    "bolt_counterbore_depth": 4.0,
+    "bolt_pad_clearance": 0.5,
+    "face_edge_chamfer": 1.0,
+    "sleeve_wall": 2.4,
+    "min_clamp_gap": 0.8,
+    "lip_engagement": 4.0,
+    "lip_wall": 2.0,
+    "lip_clearance": 0.3,
+    "louvre_pitch": 7.7,
+    "louvre_blade_thickness": 1.2,
+    "louvre_angle": 25.0,
+    "louvre_sight_overlap": 0.5,
+    "louvre_edge": "round",
+    "max_bay_width": 150.0,
+    "blade_inset": 0.0,
+    "kick_toe_radius": 0.0,
+    "kick_margin": 1.0,
+    "mullion_width": 10.0,
+    "support_mullion_width": 4.0,
+    "mullion_tail": 4.0,
+    "max_bolt_spacing": 110.0,
+    "corner_bolt_inset": 8.0,
+    "min_seam_stagger": 30.0,
+    "boss_radius": 4.0,
+    "boss_inset": 4.0,
+    "bolt_length": 20.0,
+    "fixing": "tap",
+    "tap_hole_diameter": 2.5,
+    "tap_length": 8.0,
+    "tap_chamfer": 0.5,
+    "min_thread_engagement": 5.0,
+    "min_face_slit": 2.0,
+    "trim_ear_radius": 4.6,
+    "print_bed": 255.0,
+    "bed_margin": 1.0,
+    "split": "auto",
+    "seam_vgroove": 0.8,
+    "rib_width": 4.0,
+    "rib_depth": 2.0,
+    "rib_clearance": 0.25
+  },
+  "parts": {
+    "louvre-face": {
+      "size_mm": [
+        253.0,
+        120.0,
+        35.2
+      ],
+      "volume_cm3": 143.62,
+      "print": {
+        "layers": 176,
+        "islands": 0,
+        "bridge_regions": 0,
+        "max_bridge_span_mm": 0.0,
+        "bridge_area_mm2": 0,
+        "cantilever_regions": 24,
+        "max_cantilever_mm": 0.41
+      }
+    },
+    "trim-frame": {
+      "size_mm": [
+        253.0,
+        120.0,
+        19.8
+      ],
+      "volume_cm3": 51.59,
+      "print": {
+        "layers": 99,
+        "islands": 0,
+        "bridge_regions": 0,
+        "max_bridge_span_mm": 0.0,
+        "bridge_area_mm2": 0,
+        "cantilever_regions": 48,
+        "max_cantilever_mm": 1.3
+      }
+    }
+  },
+  "fixings": {
+    "count": 6,
+    "positions_mm": [
+      [
+        -105.1,
+        -45.0
+      ],
+      [
+        0.0,
+        -45.0
+      ],
+      [
+        105.1,
+        -45.0
+      ],
+      [
+        -105.1,
+        45.0
+      ],
+      [
+        0.0,
+        45.0
+      ],
+      [
+        105.1,
+        45.0
+      ]
+    ],
+    "bolt": "M3 x 20 cap head",
+    "fixing": "self-tapping into \u00d82.5 x 8 mm printed pilot",
+    "door_range_mm": [
+      33.0,
+      45.0
+    ],
+    "max_range_for_bolt_mm": 12.2,
+    "per_door": {
+      "33 mm": {
+        "clamp_gap_mm": 0.8,
+        "lip_overlap_mm": 16.0,
+        "bolt_past_boss_top_mm": 17.2,
+        "thread_engaged_mm": 8.0
+      },
+      "35 mm": {
+        "clamp_gap_mm": 2.8,
+        "lip_overlap_mm": 14.0,
+        "bolt_past_boss_top_mm": 15.2,
+        "thread_engaged_mm": 8.0
+      },
+      "45 mm": {
+        "clamp_gap_mm": 12.8,
+        "lip_overlap_mm": 4.0,
+        "bolt_past_boss_top_mm": 5.2,
+        "thread_engaged_mm": 5.2
+      }
+    },
+    "trim_seams_x_mm": []
+  },
+  "airflow": {
+    "fan": "Fanco Quiet 150",
+    "design_speed": "low",
+    "vents": 2,
+    "throat_area_cm2": 282.5,
+    "throat_fraction_of_cutout": 0.606,
+    "slots_per_vent": 11,
+    "loss_coefficient_K": [
+      1.39,
+      1.86,
+      2.41
+    ],
+    "targets": {
+      "throat_velocity_ms": 2.5,
+      "pressure_drop_pa": 8.0
+    },
+    "low": {
+      "flow_m3h": 220.0,
+      "throat_velocity_ms": 2.16,
+      "pressure_drop_pa": 5.2,
+      "pressure_drop_range_pa": [
+        3.9,
+        6.8
+      ],
+      "delivered_m3h": 217.2,
+      "delivered_worst_m3h": 215.3,
+      "loss_vs_free_air": 0.03
+    },
+    "high": {
+      "flow_m3h": 315.0,
+      "throat_velocity_ms": 3.1,
+      "pressure_drop_pa": 10.7,
+      "pressure_drop_range_pa": [
+        8.0,
+        13.9
+      ],
+      "delivered_m3h": 301.2,
+      "delivered_worst_m3h": 296.8,
+      "loss_vs_free_air": 0.05
+    },
+    "cutout_mm": [
+      233.0,
+      100.0
+    ],
+    "bore_mm": [
+      226.2,
+      93.2
+    ],
+    "blade_normal_gap_mm": 5.78,
+    "blade_depth_mm": 16.1,
+    "sight": {
+      "rays": 33250,
+      "straight_through": 0,
+      "through_at_15deg": 0
+    },
+    "cfd": {
+      "case": "25 deg, round edges",
+      "k_total_bore": 3.461,
+      "k_louvre_bore": 1.731,
+      "k_entry": 0.5,
+      "k_lip_contraction": 0.077,
+      "k_exit": 1.153,
+      "v_bore_ms": 1.449,
+      "pressure_drop_pa": 4.36,
+      "louvre_share_pa": 2.18,
+      "delivered_m3h": 218.3,
+      "loss_vs_free_air": 0.0256
+    }
+  },
+  "sweep": {
+    "door_thickness_min=31, door_thickness_max=41": {
+      "split": false,
+      "parts": {
+        "louvre-face": {
+          "size_mm": [
+            253.0,
+            120.0,
+            33.2
+          ],
+          "volume_cm3": 140.09,
+          "print": {
+            "layers": 166,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 0,
+            "max_cantilever_mm": 0.0
+          }
+        },
+        "trim-frame": {
+          "size_mm": [
+            253.0,
+            120.0,
+            17.8
+          ],
+          "volume_cm3": 49.29,
+          "print": {
+            "layers": 89,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 24,
+            "max_cantilever_mm": 1.35
+          }
+        }
+      },
+      "sight": {
+        "rays": 33250,
+        "straight_through": 0,
+        "through_at_15deg": 0
+      }
+    },
+    "bolt_length=10, door_thickness_min=34, door_thickness_max=36": {
+      "split": false,
+      "parts": {
+        "louvre-face": {
+          "size_mm": [
+            253.0,
+            120.0,
+            36.2
+          ],
+          "volume_cm3": 145.9,
+          "print": {
+            "layers": 181,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 0,
+            "max_cantilever_mm": 0.0
+          }
+        },
+        "trim-frame": {
+          "size_mm": [
+            253.0,
+            120.0,
+            9.8
+          ],
+          "volume_cm3": 40.13,
+          "print": {
+            "layers": 49,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 24,
+            "max_cantilever_mm": 1.35
+          }
+        }
+      },
+      "sight": {
+        "rays": 33250,
+        "straight_through": 0,
+        "through_at_15deg": 0
+      }
+    },
+    "cutout_width=300, cutout_height=150": {
+      "split": true,
+      "parts": {
+        "louvre-face-groove": {
+          "size_mm": [
+            160.0,
+            170.0,
+            35.2
+          ],
+          "volume_cm3": 125.11,
+          "print": {
+            "layers": 176,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 0,
+            "max_cantilever_mm": 0.0
+          }
+        },
+        "louvre-face-tongue": {
+          "size_mm": [
+            162.0,
+            170.0,
+            35.2
+          ],
+          "volume_cm3": 125.72,
+          "print": {
+            "layers": 176,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 0,
+            "max_cantilever_mm": 0.0
+          }
+        },
+        "trim-frame-1-of-2": {
+          "size_mm": [
+            233.3,
+            170.0,
+            19.8
+          ],
+          "volume_cm3": 46.14,
+          "print": {
+            "layers": 99,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 28,
+            "max_cantilever_mm": 1.35
+          }
+        },
+        "trim-frame-2-of-2": {
+          "size_mm": [
+            86.7,
+            170.0,
+            19.8
+          ],
+          "volume_cm3": 23.41,
+          "print": {
+            "layers": 99,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 12,
+            "max_cantilever_mm": 1.35
+          }
+        }
+      },
+      "sight": {
+        "rays": 66220,
+        "straight_through": 0,
+        "through_at_15deg": 0
+      }
+    },
+    "cutout_width=250, cutout_height=120": {
+      "split": true,
+      "parts": {
+        "louvre-face-groove": {
+          "size_mm": [
+            135.0,
+            140.0,
+            35.2
+          ],
+          "volume_cm3": 93.46,
+          "print": {
+            "layers": 176,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 0,
+            "max_cantilever_mm": 0.0
+          }
+        },
+        "louvre-face-tongue": {
+          "size_mm": [
+            137.0,
+            140.0,
+            35.2
+          ],
+          "volume_cm3": 94.07,
+          "print": {
+            "layers": 176,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 0,
+            "max_cantilever_mm": 0.0
+          }
+        },
+        "trim-frame-1-of-2": {
+          "size_mm": [
+            195.8,
+            140.0,
+            19.8
+          ],
+          "volume_cm3": 37.72,
+          "print": {
+            "layers": 99,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 28,
+            "max_cantilever_mm": 1.35
+          }
+        },
+        "trim-frame-2-of-2": {
+          "size_mm": [
+            74.2,
+            140.0,
+            19.8
+          ],
+          "volume_cm3": 19.0,
+          "print": {
+            "layers": 99,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 12,
+            "max_cantilever_mm": 1.35
+          }
+        }
+      },
+      "sight": {
+        "rays": 43472,
+        "straight_through": 0,
+        "through_at_15deg": 0
+      }
+    },
+    "cutout_width=400, cutout_height=200": {
+      "split": true,
+      "parts": {
+        "louvre-face-groove": {
+          "size_mm": [
+            210.0,
+            220.0,
+            35.2
+          ],
+          "volume_cm3": 207.27,
+          "print": {
+            "layers": 176,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 0,
+            "max_cantilever_mm": 0.0
+          }
+        },
+        "louvre-face-tongue": {
+          "size_mm": [
+            212.0,
+            220.0,
+            35.2
+          ],
+          "volume_cm3": 207.87,
+          "print": {
+            "layers": 176,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 0,
+            "max_cantilever_mm": 0.0
+          }
+        },
+        "trim-frame-1-of-2": {
+          "size_mm": [
+            240.0,
+            220.0,
+            19.8
+          ],
+          "volume_cm3": 51.42,
+          "print": {
+            "layers": 99,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 24,
+            "max_cantilever_mm": 1.35
+          }
+        },
+        "trim-frame-2-of-2": {
+          "size_mm": [
+            180.0,
+            220.0,
+            19.8
+          ],
+          "volume_cm3": 41.8,
+          "print": {
+            "layers": 99,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 24,
+            "max_cantilever_mm": 1.35
+          }
+        }
+      },
+      "sight": {
+        "rays": 120120,
+        "straight_through": 0,
+        "through_at_15deg": 0
+      }
+    },
+    "cutout_width=200, cutout_height=100": {
+      "split": false,
+      "parts": {
+        "louvre-face": {
+          "size_mm": [
+            220.0,
+            120.0,
+            35.2
+          ],
+          "volume_cm3": 127.52,
+          "print": {
+            "layers": 176,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 0,
+            "max_cantilever_mm": 0.0
+          }
+        },
+        "trim-frame": {
+          "size_mm": [
+            220.0,
+            120.0,
+            19.8
+          ],
+          "volume_cm3": 46.29,
+          "print": {
+            "layers": 99,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 24,
+            "max_cantilever_mm": 1.35
+          }
+        }
+      },
+      "sight": {
+        "rays": 28500,
+        "straight_through": 0,
+        "through_at_15deg": 0
+      }
+    },
+    "trim_flange_thickness=6, bolt_counterbore_depth=4": {
+      "split": false,
+      "parts": {
+        "louvre-face": {
+          "size_mm": [
+            253.0,
+            120.0,
+            35.2
+          ],
+          "volume_cm3": 144.59,
+          "print": {
+            "layers": 176,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 0,
+            "max_cantilever_mm": 0.0
+          }
+        },
+        "trim-frame": {
+          "size_mm": [
+            253.0,
+            120.0,
+            22.8
+          ],
+          "volume_cm3": 83.25,
+          "print": {
+            "layers": 114,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 24,
+            "max_cantilever_mm": 1.35
+          }
+        }
+      },
+      "sight": {
+        "rays": 33250,
+        "straight_through": 0,
+        "through_at_15deg": 0
+      }
+    },
+    "fixing=insert, min_thread_engagement=4.5": {
+      "split": false,
+      "parts": {
+        "louvre-face": {
+          "size_mm": [
+            253.0,
+            120.0,
+            35.2
+          ],
+          "volume_cm3": 143.29,
+          "print": {
+            "layers": 176,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 0,
+            "max_cantilever_mm": 0.0
+          }
+        },
+        "trim-frame": {
+          "size_mm": [
+            253.0,
+            120.0,
+            19.8
+          ],
+          "volume_cm3": 51.59,
+          "print": {
+            "layers": 99,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 24,
+            "max_cantilever_mm": 1.35
+          }
+        }
+      },
+      "sight": {
+        "rays": 33250,
+        "straight_through": 0,
+        "through_at_15deg": 0
+      }
+    },
+    "louvre_angle=-30": {
+      "split": false,
+      "parts": {
+        "louvre-face": {
+          "size_mm": [
+            253.0,
+            120.0,
+            35.2
+          ],
+          "volume_cm3": 134.43,
+          "print": {
+            "layers": 176,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 0,
+            "max_cantilever_mm": 0.0
+          }
+        },
+        "trim-frame": {
+          "size_mm": [
+            253.0,
+            120.0,
+            19.8
+          ],
+          "volume_cm3": 51.59,
+          "print": {
+            "layers": 99,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 24,
+            "max_cantilever_mm": 1.35
+          }
+        }
+      },
+      "sight": {
+        "rays": 33250,
+        "straight_through": 0,
+        "through_at_15deg": 0
+      }
+    },
+    "louvre_angle=40, louvre_pitch=12": {
+      "split": false,
+      "parts": {
+        "louvre-face": {
+          "size_mm": [
+            253.0,
+            120.0,
+            35.2
+          ],
+          "volume_cm3": 124.94,
+          "print": {
+            "layers": 176,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 0,
+            "max_cantilever_mm": 0.0
+          }
+        },
+        "trim-frame": {
+          "size_mm": [
+            253.0,
+            120.0,
+            19.8
+          ],
+          "volume_cm3": 51.59,
+          "print": {
+            "layers": 99,
+            "islands": 0,
+            "bridge_regions": 0,
+            "max_bridge_span_mm": 0.0,
+            "bridge_area_mm2": 0,
+            "cantilever_regions": 24,
+            "max_cantilever_mm": 1.35
+          }
+        }
+      },
+      "sight": {
+        "rays": 33250,
+        "straight_through": 0,
+        "through_at_15deg": 0
+      }
+    }
+  }
+}

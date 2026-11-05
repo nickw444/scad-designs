@@ -1,0 +1,19 @@
+"""Regenerate all or selected section drawings."""
+from __future__ import annotations
+import argparse
+import importlib
+
+DRAWINGS = ('bolt_stack', 'seam_joint', 'cutout_plan', 'fan_curve', 'kick_guard', 'louvre_flow', 'louvre_flow_study',
+            'louvre_streamlines')
+
+
+def render(names):
+    for name in names:
+        importlib.import_module(f'views.drawings.{name}').render()
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('drawings', nargs='*', choices=DRAWINGS)
+    args = parser.parse_args()
+    render(args.drawings or DRAWINGS)
