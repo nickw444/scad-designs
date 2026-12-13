@@ -1,0 +1,629 @@
+{
+  "parameters_changed": {},
+  "kinematics": {
+    "open_angle_deg": 11.0,
+    "stop_angle_deg": 11.5,
+    "tip_opening_mm": 32.5,
+    "loop_mouth_opening_mm": 35.1,
+    "trigger_travel_at_fingers_mm": 10.8,
+    "trigger_travel_range_mm": [
+      3.5,
+      15.0
+    ],
+    "jaw_to_finger_ratio": 2.91,
+    "pivot": "butt; a pull straight out of the loop acts almost through it"
+  },
+  "spring": {
+    "tpu_modulus_mpa_assumed": 26.0,
+    "band_free_length_mm": 122.6,
+    "band_section_mm": "2 strands x 3.0 x 3.5",
+    "strain_closed_open": [
+      0.13,
+      0.202
+    ],
+    "stress_closed_open_mpa": [
+      3.4,
+      5.2
+    ],
+    "band_pull_closed_open_n": [
+      71.0,
+      110.1
+    ],
+    "closing_torque_closed_open_nmm": [
+      1562,
+      2376
+    ],
+    "clamp_closed_n": {
+      "mid_loop": 11.6,
+      "hook": 9.9
+    },
+    "clamp_fully_open_n": {
+      "mid_loop": 17.4,
+      "hook": 14.8
+    },
+    "trigger_force_closed_open_n": [
+      27.9,
+      41.9
+    ],
+    "horn_plate_stress_mpa": 10.3,
+    "horn_post_root_stress_mpa": 4.6,
+    "frame_post_stress_mpa": 1.0,
+    "band_variants": {
+      "standard": {
+        "preload": 0.13,
+        "printed_length_mm": 58.0,
+        "strain_closed_open": [
+          0.13,
+          0.202
+        ],
+        "clamp_at_hook_closed_open_n": [
+          9.9,
+          14.8
+        ],
+        "clamp_mid_loop_closed_open_n": [
+          11.6,
+          17.4
+        ],
+        "trigger_force_closed_open_n": [
+          27.9,
+          41.9
+        ]
+      },
+      "soft": {
+        "preload": 0.1,
+        "printed_length_mm": 59.7,
+        "strain_closed_open": [
+          0.1,
+          0.17
+        ],
+        "clamp_at_hook_closed_open_n": [
+          7.6,
+          12.4
+        ],
+        "clamp_mid_loop_closed_open_n": [
+          8.9,
+          14.6
+        ],
+        "trigger_force_closed_open_n": [
+          21.5,
+          35.1
+        ]
+      },
+      "firm": {
+        "preload": 0.16,
+        "printed_length_mm": 56.4,
+        "strain_closed_open": [
+          0.16,
+          0.233
+        ],
+        "clamp_at_hook_closed_open_n": [
+          12.1,
+          17.2
+        ],
+        "clamp_mid_loop_closed_open_n": [
+          14.3,
+          20.2
+        ],
+        "trigger_force_closed_open_n": [
+          34.3,
+          48.6
+        ]
+      },
+      "extra-firm": {
+        "preload": 0.19,
+        "printed_length_mm": 54.9,
+        "strain_closed_open": [
+          0.19,
+          0.265
+        ],
+        "clamp_at_hook_closed_open_n": [
+          14.4,
+          19.5
+        ],
+        "clamp_mid_loop_closed_open_n": [
+          17.0,
+          23.0
+        ],
+        "trigger_force_closed_open_n": [
+          40.8,
+          55.3
+        ]
+      }
+    }
+  },
+  "form": {
+    "upper_jaw_in_mouth_mm": {
+      "width": 6.0,
+      "height_at_hook": 11.9
+    },
+    "lower_jaw_width_mm": 9.7,
+    "tool_thickness_mm": 14.7,
+    "tool_thickness_across_jaws_mm": 9.7,
+    "trigger_width_mm": 11.25,
+    "overall_length_mm": 186.5,
+    "overall_height_mm": 76.0,
+    "grip_span_closed_squeezed_mm": [
+      46.3,
+      35.6
+    ],
+    "frame_area_thinner_than_min_wall_mm2": 0.13
+  },
+  "pinch": {
+    "min_gap_to_lower_jaw_mm": 1.2,
+    "at_deg": 0.0,
+    "closed_slot_under_hook_mm": 1.2,
+    "min_gap_to_head_front_walls_mm": 3.0,
+    "head_at_deg": 11.5,
+    "trigger_to_handle_fully_squeezed_mm": 1.5,
+    "trigger_to_handle_closed_mm": [
+      6.4,
+      11.5,
+      16.5
+    ]
+  },
+  "fasteners": {
+    "bolt": "M3 x 10 cap head",
+    "count": 4,
+    "cover_under_head_mm": 2.0,
+    "bolt_into_frame_mm": 8.0,
+    "insert_length_mm": 5.7,
+    "pilot_depth_mm": 9.0,
+    "sites": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "insert_wall_mm": 2.8,
+        "cover_edge_distance_mm": 15.0
+      },
+      {
+        "x": 52.0,
+        "y": 22.0,
+        "insert_wall_mm": 1.8,
+        "cover_edge_distance_mm": 9.65
+      },
+      {
+        "x": 74.0,
+        "y": 30.0,
+        "insert_wall_mm": 3.14,
+        "cover_edge_distance_mm": 12.75
+      },
+      {
+        "x": 100.0,
+        "y": -20.5,
+        "insert_wall_mm": 5.0,
+        "cover_edge_distance_mm": 7.2
+      }
+    ]
+  },
+  "stops": {
+    "closing_stop": {
+      "deg": 0.0,
+      "overlap_at_mm3": 0,
+      "overlap_0.4deg_past_mm3": 17.516
+    },
+    "opening_stop": {
+      "deg": 11.5,
+      "overlap_at_mm3": 0.0113,
+      "overlap_0.4deg_past_mm3": 5.827
+    }
+  },
+  "retention": {
+    "model": "rigid round chin, frictionless, worst of straight and +-20 deg pulls",
+    "chins": [
+      {
+        "diameter_mm": 3.0,
+        "result": "escapes",
+        "pull_to_escape_n": 23.1
+      },
+      {
+        "diameter_mm": 4.0,
+        "result": "escapes",
+        "pull_to_escape_n": 25.6
+      },
+      {
+        "diameter_mm": 5.0,
+        "result": "escapes",
+        "pull_to_escape_n": 33.6
+      },
+      {
+        "diameter_mm": 6.0,
+        "result": "escapes",
+        "pull_to_escape_n": 34.3
+      },
+      {
+        "diameter_mm": 7.0,
+        "result": "escapes",
+        "pull_to_escape_n": 34.1
+      },
+      {
+        "diameter_mm": 8.0,
+        "result": "escapes",
+        "pull_to_escape_n": 39.1
+      },
+      {
+        "diameter_mm": 9.0,
+        "result": "escapes",
+        "pull_to_escape_n": 33.6
+      },
+      {
+        "diameter_mm": 10.0,
+        "result": "escapes",
+        "pull_to_escape_n": 32.5
+      },
+      {
+        "diameter_mm": 11.0,
+        "result": "escapes",
+        "pull_to_escape_n": 32.3
+      },
+      {
+        "diameter_mm": 12.0,
+        "result": "escapes",
+        "pull_to_escape_n": 31.4
+      }
+    ]
+  },
+  "motion": {
+    "angles": [
+      {
+        "deg": 0.0,
+        "frame|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "cover|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        },
+        "cover|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.4
+        },
+        "lever|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        }
+      },
+      {
+        "deg": 1.15,
+        "frame|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "cover|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        },
+        "cover|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.4
+        },
+        "lever|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        }
+      },
+      {
+        "deg": 2.3,
+        "frame|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "cover|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        },
+        "cover|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.4
+        },
+        "lever|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        }
+      },
+      {
+        "deg": 3.45,
+        "frame|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "cover|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        },
+        "cover|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.4
+        },
+        "lever|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        }
+      },
+      {
+        "deg": 4.6,
+        "frame|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "cover|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        },
+        "cover|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.4
+        },
+        "lever|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        }
+      },
+      {
+        "deg": 5.75,
+        "frame|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "cover|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        },
+        "cover|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.4
+        },
+        "lever|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        }
+      },
+      {
+        "deg": 6.9,
+        "frame|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "cover|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        },
+        "cover|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.4
+        },
+        "lever|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        }
+      },
+      {
+        "deg": 8.05,
+        "frame|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "cover|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        },
+        "cover|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.4
+        },
+        "lever|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        }
+      },
+      {
+        "deg": 9.2,
+        "frame|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.242
+        },
+        "cover|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        },
+        "cover|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.4
+        },
+        "lever|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        }
+      },
+      {
+        "deg": 10.35,
+        "frame|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.115
+        },
+        "cover|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        },
+        "cover|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.4
+        },
+        "lever|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        }
+      },
+      {
+        "deg": 11.0,
+        "frame|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.038
+        },
+        "cover|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        },
+        "cover|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.4
+        },
+        "lever|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        }
+      },
+      {
+        "deg": 11.5,
+        "frame|lever": {
+          "overlap_mm3": 0.0113,
+          "gap_mm": 0.0
+        },
+        "cover|lever": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|band": {
+          "overlap_mm3": 0.0,
+          "gap_mm": 0.0
+        },
+        "cover|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.4
+        },
+        "lever|band": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        }
+      }
+    ],
+    "worst": {
+      "frame|lever": {
+        "max_overlap_mm3": 0.0113,
+        "min_gap_mm": 0.2419
+      },
+      "cover|lever": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 0.25
+      },
+      "frame|band": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 99.0
+      },
+      "cover|band": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 0.4
+      },
+      "lever|band": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 99.0
+      }
+    }
+  },
+  "print": {
+    "frame": {
+      "watertight": true,
+      "islands": 0,
+      "max_cantilever_mm": 0.78,
+      "max_bridge_mm": 2.01
+    },
+    "cover": {
+      "watertight": true,
+      "islands": 0,
+      "max_cantilever_mm": 0.0,
+      "max_bridge_mm": 0.0
+    },
+    "lever": {
+      "watertight": true,
+      "islands": 0,
+      "max_cantilever_mm": 0.42,
+      "max_bridge_mm": 0.0
+    },
+    "band": {
+      "watertight": true,
+      "islands": 0,
+      "max_cantilever_mm": 0.0,
+      "max_bridge_mm": 0.0
+    }
+  },
+  "strength": {
+    "design_load_n": 78.5,
+    "fish_kg": 4.0,
+    "dynamic_factor": 2.0,
+    "upper_jaw_stress_mpa": 18.3,
+    "lower_jaw_root_stress_mpa": 10.8,
+    "pivot_pin_force_n": 188.5,
+    "pivot_pin_stress_mpa": 1.6,
+    "pull_to_open_by_torque_n": 381.0
+  },
+  "buoyancy": {
+    "parts": {
+      "frame": {
+        "volume_cm3": 38.3,
+        "mass_g": 33.8
+      },
+      "cover": {
+        "volume_cm3": 24.9,
+        "mass_g": 22.1
+      },
+      "lever": {
+        "volume_cm3": 18.7,
+        "mass_g": 15.7
+      },
+      "band": {
+        "volume_cm3": 1.3,
+        "mass_g": 1.6
+      }
+    },
+    "hardware_g": 6.4,
+    "mass_g": 79.5,
+    "displacement_g_freshwater": 83.2,
+    "reserve_buoyancy_g": 3.7,
+    "assumes": "1.6 mm walls, 1.0 mm top/bottom, 15% infill, sealed"
+  },
+  "failures": []
+}

@@ -21,8 +21,20 @@ def component_name(item):
 
 def render_assembly(assembly, output: Path, *, camera, look_at=(0, 0, 50),
                     title='', width=1600, height=1200,
-                    palette: Mapping[str, str] | None = None):
+                    palette: Mapping[str, str] | None = None,
+                    annotations=(), subtitle: str = '', badge: str = '',
+                    legend_exclude=()):
     """Render an assembly with ``.components`` containing named ``.shape`` items.
+
+    Optional extras for instruction sheets:
+
+    * ``annotations``: callouts, each a mapping with ``point`` (3D, mm),
+      ``text`` (may contain newlines) and ``offset`` (label position in
+      pixels relative to the projected point). A leader line runs from a dot
+      on the point to the label box.
+    * ``subtitle``: a second, smaller line under the title.
+    * ``badge``: short text (a step number) in a filled circle before the title.
+    * ``legend_exclude``: component names left out of the legend.
 
     Colours can be supplied by a project palette or a component's ``color``
     attribute. Unknown names use a neutral default colour.
@@ -106,12 +118,52 @@ def render_assembly(assembly, output: Path, *, camera, look_at=(0, 0, 50),
     draw = ImageDraw.Draw(image)
     font = ImageFont.load_default(size=28)
     small = ImageFont.load_default(size=19)
+    title_x = 64
+    if badge:
+        draw.ellipse((52, 28, 112, 88), fill='#20344d')
+        bw = draw.textlength(badge, font=font)
+        draw.text((82 - bw / 2, 42), badge, font=font, fill='#ffffff')
+        title_x = 128
     if title:
-        draw.text((64, 40), title, font=font, fill='#20344d')
+        draw.text((title_x, 40), title, font=font, fill='#20344d')
+    if subtitle:
+        draw.text((title_x, 80), subtitle, font=small, fill='#4a5a6e')
+
+    def to_px(point):
+        q = (np.asarray(point, dtype=float) - target) @ basis
+        xy = (q[:2] - centre) * scale
+        return xy[0] + width / 2, height / 2 - 5 - xy[1]
+
+    note_font = ImageFont.load_default(size=21)
+    for note in annotations:
+        px, py = to_px(note['point'])
+        dx, dy = note.get('offset', (80, -60))
+        lines = str(note['text']).split('\n')
+        tw = max(draw.textlength(line, font=note_font) for line in lines)
+        th = 26 * len(lines)
+        lx, ly = px + dx, py + dy
+        box = (lx - 10, ly - 8, lx + tw + 10, ly + th + 4)
+        if dx < 0:
+            box = (lx - tw - 10, ly - 8, lx + 10, ly + th + 4)
+        # Keep the label inside the drawing area (below the title, above the legend).
+        shift_x = max(12 - box[0], 0) - max(box[2] - (width - 12), 0)
+        shift_y = max(118 - box[1], 0) - max(box[3] - (height - 130), 0)
+        box = (box[0] + shift_x, box[1] + shift_y, box[2] + shift_x, box[3] + shift_y)
+        # Leader to the nearest point of the label box.
+        bx = min(max(px, box[0]), box[2])
+        by = min(max(py, box[1]), box[3])
+        draw.line((px, py, bx, by), fill='#20344d', width=2)
+        draw.ellipse((px - 5, py - 5, px + 5, py + 5), fill='#e4572e', outline='#20344d')
+        draw.rounded_rectangle(box, radius=6, fill='#ffffff', outline='#20344d', width=2)
+        tx = box[0] + 10
+        for i, line in enumerate(lines):
+            draw.text((tx, box[1] + 6 + 26 * i), line, font=note_font, fill='#20344d')
     legend = []
     legend_colours = {}
     for item in assembly.components:
         name = component_name(item)
+        if name in legend_exclude:
+            continue
         if name not in legend:
             legend.append(name)
             legend_colours[name] = palette.get(name, getattr(item, 'color', DEFAULT_COLOUR))

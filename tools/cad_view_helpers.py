@@ -14,10 +14,12 @@ from cad_sections_build123d import section_svg
 
 
 def assembly_view(script, assembly, *, camera, title, look_at=(0, 0, 50),
-                  palette=None, width=1600, height=1200):
+                  palette=None, width=1600, height=1200, **extras):
+    """``extras`` pass through to ``render_assembly`` (annotations,
+    subtitle, badge, legend_exclude)."""
     output = Path(script).with_suffix('.png')
     render_assembly(assembly, output, camera=camera, look_at=look_at,
-                    title=title, palette=palette, width=width, height=height)
+                    title=title, palette=palette, width=width, height=height, **extras)
     print(output)
     return output
 

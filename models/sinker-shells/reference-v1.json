@@ -1,0 +1,19 @@
+{
+  "description": "Frozen baseline: original conical roof and external strap/stud, before compact seam redesign. Bounds exclude the original unmodelled hinge loop.",
+  "presets": {
+    "ball-4": {
+      "closed_bounds_mm": [
+        17.738376675878513,
+        26.900000200000004,
+        23.314422966478404
+      ]
+    },
+    "bean-3": {
+      "closed_bounds_mm": [
+        26.171710711871626,
+        26.61593175893536,
+        26.15441471232696
+      ]
+    }
+  }
+}
