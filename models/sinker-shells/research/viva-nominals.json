@@ -1,0 +1,118 @@
+{
+  "source": "https://online.fliphtml5.com/biqnw/pvxs/#p=47",
+  "image_url": "https://online.fliphtml5.com/biqnw/pvxs/files/large/47.webp?1632361406",
+  "source_sha256": "8098263f2bc804d734ec3e5cd699c02de2b74c642dab863c13bb666f3a415566",
+  "printed_page": 45,
+  "reader_page": 47,
+  "image_size_px": [
+    1179,
+    1600
+  ],
+  "assumed_page_width_mm": 209.90277777777777,
+  "pixels_per_mm": 5.616886124528552,
+  "assumptions": [
+    "The chart is marked 1:1; the reader metadata is 595\u00d7808.",
+    "595 reader units are interpreted as PDF points: 209.903 mm width. Original PDF physical size not verified.",
+    "Photographs may be oblique; these are approximate projected L/W, not caliper measurements.",
+    "T is inferred using an ellipsoid, lead density .01134 g/mm\u00b3 and 2.4 mm cylindrical bore.",
+    "Supplier masses are nominal. No dimensional tolerance or thickness is published.",
+    "Do not equate image-estimate uncertainty with the chosen shell CAD clearance."
+  ],
+  "beans": [
+    {
+      "size": 1,
+      "supplier_mass_g": 11,
+      "photo_bounds_px": [
+        105,
+        62
+      ],
+      "image_derived_LW_mm": [
+        18.69,
+        11.04
+      ],
+      "working_LWT_mm": [
+        19,
+        11,
+        9.5
+      ],
+      "inferred_T_before_rounding_mm": 9.65,
+      "estimated": true
+    },
+    {
+      "size": 2,
+      "supplier_mass_g": 17,
+      "photo_bounds_px": [
+        129,
+        75
+      ],
+      "image_derived_LW_mm": [
+        22.97,
+        13.35
+      ],
+      "working_LWT_mm": [
+        23,
+        13.5,
+        10.0
+      ],
+      "inferred_T_before_rounding_mm": 9.861,
+      "estimated": true
+    },
+    {
+      "size": 3,
+      "supplier_mass_g": 29,
+      "photo_bounds_px": [
+        143,
+        84
+      ],
+      "image_derived_LW_mm": [
+        25.46,
+        14.95
+      ],
+      "working_LWT_mm": [
+        25.5,
+        15,
+        13.5
+      ],
+      "inferred_T_before_rounding_mm": 13.345,
+      "estimated": true
+    },
+    {
+      "size": 4,
+      "supplier_mass_g": 37,
+      "photo_bounds_px": [
+        155,
+        91
+      ],
+      "image_derived_LW_mm": [
+        27.6,
+        16.2
+      ],
+      "working_LWT_mm": [
+        28,
+        16,
+        14.5
+      ],
+      "inferred_T_before_rounding_mm": 14.45,
+      "estimated": true
+    },
+    {
+      "size": 5,
+      "supplier_mass_g": 50,
+      "photo_bounds_px": [
+        171,
+        102
+      ],
+      "image_derived_LW_mm": [
+        30.44,
+        18.16
+      ],
+      "working_LWT_mm": [
+        30.5,
+        18,
+        16.0
+      ],
+      "inferred_T_before_rounding_mm": 15.819,
+      "estimated": true
+    }
+  ]
+}

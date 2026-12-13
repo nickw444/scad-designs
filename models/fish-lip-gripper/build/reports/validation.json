@@ -1,0 +1,2710 @@
+{
+  "parameters_changed": {},
+  "kinematics": {
+    "stroke_mm": 29.18,
+    "slider_open_x": -6.18,
+    "slider_lock_x": 23.0,
+    "dwell_mm": 7.0,
+    "jaw_opening_deg": 50.0,
+    "max_pressure_angle_deg": 48.4,
+    "max_pressure_angle_while_jaw_moves_fast_deg": 34.5,
+    "dwell_backdrive_n_per_nm": 0.0,
+    "lock_pin_lever_mm": 23.0,
+    "beak_stop_angle_deg": 2.0,
+    "beak_on_stop_from_slider_x": 10.55,
+    "locked_play": "none: the TPU spring presses the beak onto the throat stop and the hub onto the cam pin",
+    "open_tip_gap_mm": 54.1
+  },
+  "form": {
+    "jaw_widths_mm": {
+      "lower jaw (floor + layer 1)": 8.45,
+      "upper jaw behind the slim front (layers 1 + 2)": 11.3,
+      "upper jaw in the mouth (layer-1 blade)": 5.0,
+      "jaw stack across the tips": 8.45
+    },
+    "body_thickness_mm": 20.0,
+    "frame_area_thinner_than_min_wall_mm2": {
+      "layer-1 frame": 1.64,
+      "full-height frame": 2.48
+    }
+  },
+  "pinch": {
+    "min_gap_to_lower_jaw_mm": 1.28,
+    "at_jaw_angle_deg": 2.0,
+    "min_gap_to_other_reachable_frame_mm": 3.0,
+    "closed_tip_gap_mm": 1.5,
+    "jaw_below_window_edge_mm2": 0.0,
+    "window_edge_clearance_mm": 1.4
+  },
+  "spring": {
+    "tpu_modulus_mpa_assumed": 26.0,
+    "strut_buckling_force_n": 29.1,
+    "strut_prebuckling_rate_n_per_mm": 28.0,
+    "hard_limit_deg": 7.95,
+    "torque_free_nmm": 260,
+    "torque_locked_nmm": 422,
+    "torque_at_limit_nmm": 465,
+    "clamp_cap_n": {
+      "back_of_opening": 21.1,
+      "mid_opening": 13.3,
+      "tips": 8.5
+    },
+    "locked_beak_holds_until_n": {
+      "back_of_opening": 19.2,
+      "mid_opening": 12.0,
+      "tips": 7.7
+    },
+    "hold_to_cap_ratio": 0.91,
+    "jaws_capped_up_to_mm": 17.0,
+    "tip_gap_locked_mm": 1.5,
+    "tip_gap_sprung_to_limit_mm": 8.9,
+    "strut_shortening_at_limit_mm": 2.75,
+    "strut_end_strain_at_limit": 0.34,
+    "strut_bow_at_limit_mm": 3.02,
+    "strut_bow_room_mm": 3.5,
+    "lug_stress_mpa": 2.6,
+    "lug_reaches_pocket_end": false
+  },
+  "retention": {
+    "model": "rigid round chin pulled straight out toward the tips, frictionless",
+    "chins": [
+      {
+        "diameter_mm": 3.0,
+        "result": "escapes",
+        "pull_to_escape_n": 14.5
+      },
+      {
+        "diameter_mm": 4.0,
+        "result": "escapes",
+        "pull_to_escape_n": 16.5
+      },
+      {
+        "diameter_mm": 5.0,
+        "result": "escapes",
+        "pull_to_escape_n": 17.6
+      },
+      {
+        "diameter_mm": 6.0,
+        "result": "escapes",
+        "pull_to_escape_n": 18.4
+      },
+      {
+        "diameter_mm": 7.0,
+        "result": "escapes",
+        "pull_to_escape_n": 19.7
+      },
+      {
+        "diameter_mm": 8.0,
+        "result": "held",
+        "pull_to_escape_n": null
+      },
+      {
+        "diameter_mm": 9.0,
+        "result": "held",
+        "pull_to_escape_n": null
+      },
+      {
+        "diameter_mm": 10.0,
+        "result": "held",
+        "pull_to_escape_n": null
+      },
+      {
+        "diameter_mm": 11.0,
+        "result": "held",
+        "pull_to_escape_n": null
+      },
+      {
+        "diameter_mm": 12.0,
+        "result": "held",
+        "pull_to_escape_n": null
+      }
+    ]
+  },
+  "fasteners": {
+    "bolt": "M3 x 10 cap head",
+    "count": 5,
+    "lid_under_head_mm": 2.0,
+    "bolt_into_frame_mm": 8.0,
+    "insert_length_mm": 5.7,
+    "pilot_depth_mm": 9.0,
+    "sites": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "insert_wall_mm": 2.8,
+        "lid_edge_distance_mm": 17.01
+      },
+      {
+        "x": -14.0,
+        "y": 33.0,
+        "insert_wall_mm": 2.89,
+        "lid_edge_distance_mm": 5.15
+      },
+      {
+        "x": -62.0,
+        "y": 1.5,
+        "insert_wall_mm": 5.56,
+        "lid_edge_distance_mm": 7.76
+      },
+      {
+        "x": -95.0,
+        "y": 11.0,
+        "insert_wall_mm": 13.87,
+        "lid_edge_distance_mm": 16.07
+      },
+      {
+        "x": 9.5,
+        "y": -24.0,
+        "insert_wall_mm": 6.05,
+        "lid_edge_distance_mm": 9.08
+      }
+    ]
+  },
+  "detent": {
+    "beam_stiffness_n_per_mm": 2.17,
+    "deflection_mm": 0.7,
+    "preload_n": 1.52,
+    "escape_force_n": 4.0,
+    "beam_stress_mpa": 6.9
+  },
+  "stops": {
+    "open_stop": {
+      "slider_x": -6.48,
+      "overlap_at_stop_mm3": 0,
+      "overlap_0.4mm_past_mm3": 15.21
+    },
+    "lock_stop": {
+      "slider_x": 23.3,
+      "overlap_at_stop_mm3": 0,
+      "overlap_0.4mm_past_mm3": 6.988
+    },
+    "closing_stop": {
+      "stop_angle_deg": 2.0,
+      "overlap_at_stop_mm2": 0,
+      "gap_at_stop_mm": 0.0,
+      "overlap_0.4deg_past_mm2": 0.537
+    }
+  },
+  "motion": {
+    "positions": [
+      {
+        "s": -6.48,
+        "hub_deg": 50.89,
+        "beak_rest_deg": 50.89,
+        "beak_limit_deg": 58.84,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.682
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 22.579
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.194
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.345
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": -6.18,
+        "hub_deg": 50.0,
+        "beak_rest_deg": 50.0,
+        "beak_limit_deg": 57.95,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.882
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 22.466
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.09
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.262
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": -5.49,
+        "hub_deg": 47.91,
+        "beak_rest_deg": 47.91,
+        "beak_limit_deg": 55.86,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 1.435
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 22.187
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.865
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.085
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": -4.5,
+        "hub_deg": 44.83,
+        "beak_rest_deg": 44.83,
+        "beak_limit_deg": 52.78,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.309
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 21.747
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.585
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 1.865
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": -3.51,
+        "hub_deg": 41.66,
+        "beak_rest_deg": 41.66,
+        "beak_limit_deg": 49.61,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.224
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 21.259
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.358
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 1.685
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": -2.51,
+        "hub_deg": 38.42,
+        "beak_rest_deg": 38.42,
+        "beak_limit_deg": 46.37,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 20.724
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.185
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 1.549
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": -1.52,
+        "hub_deg": 35.12,
+        "beak_rest_deg": 35.12,
+        "beak_limit_deg": 43.07,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 20.144
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.068
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 1.457
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": -0.53,
+        "hub_deg": 31.79,
+        "beak_rest_deg": 31.79,
+        "beak_limit_deg": 39.74,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 19.524
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.008
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 1.41
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 0.47,
+        "hub_deg": 28.44,
+        "beak_rest_deg": 28.44,
+        "beak_limit_deg": 36.39,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 18.87
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 1.408
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 1.46,
+        "hub_deg": 25.11,
+        "beak_rest_deg": 25.11,
+        "beak_limit_deg": 33.06,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 18.188
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 1.453
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 2.45,
+        "hub_deg": 21.81,
+        "beak_rest_deg": 21.81,
+        "beak_limit_deg": 29.76,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 17.485
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 1.542
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 3.44,
+        "hub_deg": 18.56,
+        "beak_rest_deg": 18.56,
+        "beak_limit_deg": 26.51,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 16.77
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 1.676
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 4.44,
+        "hub_deg": 15.39,
+        "beak_rest_deg": 15.39,
+        "beak_limit_deg": 23.34,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.251
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 16.05
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 1.852
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 5.43,
+        "hub_deg": 12.36,
+        "beak_rest_deg": 12.36,
+        "beak_limit_deg": 20.31,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.268
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 15.345
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 6.42,
+        "hub_deg": 9.58,
+        "beak_rest_deg": 9.58,
+        "beak_limit_deg": 17.53,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.29
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 14.687
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 7.42,
+        "hub_deg": 7.14,
+        "beak_rest_deg": 7.14,
+        "beak_limit_deg": 15.09,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.29
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 14.098
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 8.41,
+        "hub_deg": 5.08,
+        "beak_rest_deg": 5.08,
+        "beak_limit_deg": 13.03,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.29
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 13.595
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 9.4,
+        "hub_deg": 3.41,
+        "beak_rest_deg": 3.41,
+        "beak_limit_deg": 11.36,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.251
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 13.184
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.239
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 10.39,
+        "hub_deg": 2.13,
+        "beak_rest_deg": 2.13,
+        "beak_limit_deg": 10.08,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.249
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 12.867
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.022
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 11.39,
+        "hub_deg": 1.2,
+        "beak_rest_deg": 2.0,
+        "beak_limit_deg": 9.15,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.249
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 12.637
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.154
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 12.38,
+        "hub_deg": 0.58,
+        "beak_rest_deg": 2.0,
+        "beak_limit_deg": 8.53,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.249
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 12.484
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.272
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 13.37,
+        "hub_deg": 0.22,
+        "beak_rest_deg": 2.0,
+        "beak_limit_deg": 8.17,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 12.394
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 14.36,
+        "hub_deg": 0.05,
+        "beak_rest_deg": 2.0,
+        "beak_limit_deg": 8.0,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 12.352
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 15.36,
+        "hub_deg": 0.0,
+        "beak_rest_deg": 2.0,
+        "beak_limit_deg": 7.95,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 12.329
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 16.0,
+        "hub_deg": 0.0,
+        "beak_rest_deg": 2.0,
+        "beak_limit_deg": 7.95,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 12.329
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 16.35,
+        "hub_deg": 0.0,
+        "beak_rest_deg": 2.0,
+        "beak_limit_deg": 7.95,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 12.329
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 17.34,
+        "hub_deg": 0.0,
+        "beak_rest_deg": 2.0,
+        "beak_limit_deg": 7.95,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 12.329
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 18.34,
+        "hub_deg": 0.0,
+        "beak_rest_deg": 2.0,
+        "beak_limit_deg": 7.95,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 12.329
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 19.33,
+        "hub_deg": 0.0,
+        "beak_rest_deg": 2.0,
+        "beak_limit_deg": 7.95,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 12.329
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 20.32,
+        "hub_deg": 0.0,
+        "beak_rest_deg": 2.0,
+        "beak_limit_deg": 7.95,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 12.329
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 21.31,
+        "hub_deg": 0.0,
+        "beak_rest_deg": 2.0,
+        "beak_limit_deg": 7.95,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 12.329
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 1.889
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 22.31,
+        "hub_deg": 0.0,
+        "beak_rest_deg": 2.0,
+        "beak_limit_deg": 7.95,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 12.329
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 1.751
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 23.0,
+        "hub_deg": 0.0,
+        "beak_rest_deg": 2.0,
+        "beak_limit_deg": 7.95,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 12.329
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 1.656
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      },
+      {
+        "s": 23.3,
+        "hub_deg": 0.0,
+        "beak_rest_deg": 2.0,
+        "beak_limit_deg": 7.95,
+        "frame|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "lid|hub": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "hub|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "frame|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 3.551
+        },
+        "hub|spring": {
+          "overlap_mm3": 6.72,
+          "gap_mm": 0.0
+        },
+        "slider|spring": {
+          "overlap_mm3": 0,
+          "gap_mm": 12.329
+        },
+        "frame|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.0
+        },
+        "lid|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-rest|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 2.0
+        },
+        "hub|beak-rest": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.3
+        },
+        "frame|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "lid|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.25
+        },
+        "beak-sprung|slider": {
+          "overlap_mm3": 0,
+          "gap_mm": 1.614
+        },
+        "hub|beak-sprung": {
+          "overlap_mm3": 0,
+          "gap_mm": 0.011
+        }
+      }
+    ],
+    "beak_limit_deg": 7.95,
+    "worst": {
+      "frame|hub": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 0.3
+      },
+      "lid|hub": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 0.25
+      },
+      "hub|slider": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 0.2491
+      },
+      "frame|slider": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 0.25
+      },
+      "lid|slider": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 0.25
+      },
+      "frame|spring": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 0.6821
+      },
+      "slider|spring": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 12.3286
+      },
+      "frame|beak-rest": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 0.25
+      },
+      "lid|beak-rest": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 0.25
+      },
+      "beak-rest|slider": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 2.0
+      },
+      "frame|beak-sprung": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 0.25
+      },
+      "lid|beak-sprung": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 0.25
+      },
+      "beak-sprung|slider": {
+        "max_overlap_mm3": 0.0,
+        "min_gap_mm": 1.4083
+      }
+    }
+  },
+  "print": {
+    "frame": {
+      "watertight": true,
+      "islands": 0,
+      "max_cantilever_mm": 0.5,
+      "max_bridge_mm": 1.0
+    },
+    "lid": {
+      "watertight": true,
+      "islands": 0,
+      "max_cantilever_mm": 0.0,
+      "max_bridge_mm": 0.0
+    },
+    "jaw-hub": {
+      "watertight": true,
+      "islands": 0,
+      "max_cantilever_mm": 0.0,
+      "max_bridge_mm": 0.0
+    },
+    "upper-jaw": {
+      "watertight": true,
+      "islands": 0,
+      "max_cantilever_mm": 0.57,
+      "max_bridge_mm": 1.0
+    },
+    "jaw-spring": {
+      "watertight": true,
+      "islands": 0,
+      "max_cantilever_mm": 0.0,
+      "max_bridge_mm": 0.0
+    },
+    "thumb-slider": {
+      "watertight": true,
+      "islands": 0,
+      "max_cantilever_mm": 0.0,
+      "max_bridge_mm": 0.0
+    }
+  },
+  "strength": {
+    "design_load_n": 78.5,
+    "fish_kg": 4.0,
+    "dynamic_factor": 2.0,
+    "cam_pin_force_n": 225.2,
+    "cam_pin_root_stress_mpa": 7.6,
+    "pivot_pin_force_n": 303.7,
+    "pivot_pin_stress_mpa": 4.7,
+    "upper_jaw_root_stress_mpa": 18.0,
+    "lower_jaw_root_stress_mpa": 15.8
+  },
+  "buoyancy": {
+    "parts": {
+      "frame": {
+        "volume_cm3": 64.3,
+        "mass_g": 45.9
+      },
+      "lid": {
+        "volume_cm3": 32.2,
+        "mass_g": 27.6
+      },
+      "jaw-hub": {
+        "volume_cm3": 4.1,
+        "mass_g": 5.2
+      },
+      "upper-jaw": {
+        "volume_cm3": 7.3,
+        "mass_g": 6.6
+      },
+      "jaw-spring": {
+        "volume_cm3": 0.1,
+        "mass_g": 0.1
+      },
+      "thumb-slider": {
+        "volume_cm3": 11.8,
+        "mass_g": 9.4
+      }
+    },
+    "hardware_g": 8.0,
+    "mass_g": 102.8,
+    "displacement_g_freshwater": 119.8,
+    "reserve_buoyancy_g": 17.0,
+    "assumes": "1.6 mm walls, 1.0 mm top/bottom, 15% infill, sealed"
+  },
+  "failures": []
+}

@@ -1,0 +1,401 @@
+{
+  "ball-00": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 55.960921606991946,
+      "receiver": 51.16435710122059
+    },
+    "print_bounds_mm": [
+      10.420979040780747,
+      21.160000199999995,
+      6.100002445729768
+    ],
+    "closed_bounds_mm": [
+      10.420979040780747,
+      10.610000099999997,
+      9.8000002
+    ],
+    "internal_supports_required": true
+  },
+  "ball-0": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 55.99774917803819,
+      "receiver": 51.14986097740557
+    },
+    "print_bounds_mm": [
+      11.933432229387021,
+      24.160000199999995,
+      6.850002856533993
+    ],
+    "closed_bounds_mm": [
+      11.933432229387021,
+      12.110000099999997,
+      11.300000200000003
+    ],
+    "internal_supports_required": true
+  },
+  "ball-1": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 56.143838864705835,
+      "receiver": 51.127073423033565
+    },
+    "print_bounds_mm": [
+      13.443095081759937,
+      27.1600002,
+      7.600003267338219
+    ],
+    "closed_bounds_mm": [
+      13.443095081759937,
+      13.6100001,
+      12.800000200000001
+    ],
+    "internal_supports_required": true
+  },
+  "ball-2": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 55.977811519965364,
+      "receiver": 51.09861156252575
+    },
+    "print_bounds_mm": [
+      15.453051678591537,
+      31.1600002,
+      8.600003815077185
+    ],
+    "closed_bounds_mm": [
+      15.453051678591537,
+      15.6100001,
+      14.8000002
+    ],
+    "internal_supports_required": true
+  },
+  "ball-3": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 55.947415567377156,
+      "receiver": 51.06076440278772
+    },
+    "print_bounds_mm": [
+      17.460721834571697,
+      35.160000200000006,
+      9.60000436281615
+    ],
+    "closed_bounds_mm": [
+      17.460721834571697,
+      17.6100001,
+      16.800000200000003
+    ],
+    "internal_supports_required": true
+  },
+  "ball-4": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 55.913240248461165,
+      "receiver": 51.026830820715894
+    },
+    "print_bounds_mm": [
+      19.46681298483974,
+      39.1600002,
+      10.60000491055512
+    ],
+    "closed_bounds_mm": [
+      19.46681298483974,
+      19.6100001,
+      18.8000002
+    ],
+    "internal_supports_required": true
+  },
+  "ball-4A": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 56.12454727754198,
+      "receiver": 50.99307194187404
+    },
+    "print_bounds_mm": [
+      21.471767709918694,
+      43.160000200000006,
+      11.600005458294087
+    ],
+    "closed_bounds_mm": [
+      21.471767709918694,
+      21.6100001,
+      20.800000200000003
+    ],
+    "internal_supports_required": true
+  },
+  "ball-5": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 56.22219384266063,
+      "receiver": 50.96040073039673
+    },
+    "print_bounds_mm": [
+      23.47587718042397,
+      47.16000020000001,
+      12.600006006033055
+    ],
+    "closed_bounds_mm": [
+      23.47587718042397,
+      23.610000100000004,
+      22.800000200000007
+    ],
+    "internal_supports_required": true
+  },
+  "ball-6": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 56.23057983485961,
+      "receiver": 50.94375590003745
+    },
+    "print_bounds_mm": [
+      24.477679828592247,
+      49.16319495069555,
+      13.100006279902543
+    ],
+    "closed_bounds_mm": [
+      24.477679828592247,
+      24.6100001,
+      23.8000002
+    ],
+    "internal_supports_required": true
+  },
+  "ball-7": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 56.2438291765428,
+      "receiver": 50.910494504053226
+    },
+    "print_bounds_mm": [
+      26.48087631843687,
+      53.169611944483506,
+      14.100006827641504
+    ],
+    "closed_bounds_mm": [
+      26.48087631843687,
+      26.6100001,
+      25.8000002
+    ],
+    "internal_supports_required": true
+  },
+  "ball-8": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 55.82899348416591,
+      "receiver": 50.885928988778346
+    },
+    "print_bounds_mm": [
+      27.982973594548337,
+      56.173888153852005,
+      14.85000723844573
+    ],
+    "closed_bounds_mm": [
+      27.982973594548337,
+      28.110000099999997,
+      27.300000200000007
+    ],
+    "internal_supports_required": true
+  },
+  "ball-9": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 55.86228262842395,
+      "receiver": 51.21476723370928
+    },
+    "print_bounds_mm": [
+      29.484857330398313,
+      59.1777748990062,
+      15.600007649249955
+    ],
+    "closed_bounds_mm": [
+      29.484857330398313,
+      29.6100001,
+      28.800000200000007
+    ],
+    "internal_supports_required": true
+  },
+  "ball-9A": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 55.81806212683333,
+      "receiver": 51.20996353673967
+    },
+    "print_bounds_mm": [
+      30.48601010618484,
+      61.18017542834758,
+      16.100007923119446
+    ],
+    "closed_bounds_mm": [
+      30.48601010618484,
+      30.6100001,
+      29.8000002
+    ],
+    "internal_supports_required": true
+  },
+  "ball-10": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 55.853058581123776,
+      "receiver": 50.916162406254
+    },
+    "print_bounds_mm": [
+      32.48810263766171,
+      65.18457647678463,
+      17.10000847085841
+    ],
+    "closed_bounds_mm": [
+      32.48810263766171,
+      32.6100001,
+      31.8000002
+    ],
+    "internal_supports_required": true
+  },
+  "bean-1": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 55.67408325970794,
+      "receiver": 51.053590077363594
+    },
+    "print_bounds_mm": [
+      25.047717438163154,
+      29.140326920911605,
+      7.181821898705709
+    ],
+    "closed_bounds_mm": [
+      25.047717438163154,
+      14.66263167894737,
+      11.963636563636369
+    ],
+    "internal_supports_required": true
+  },
+  "bean-2": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 56.16988382567052,
+      "receiver": 50.77846537281046
+    },
+    "print_bounds_mm": [
+      29.508561483567576,
+      34.682633305718554,
+      7.370374192435809
+    ],
+    "closed_bounds_mm": [
+      29.508561483567576,
+      17.4700001,
+      12.340740940740746
+    ],
+    "internal_supports_required": true
+  },
+  "bean-3": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 56.19178506886411,
+      "receiver": 50.94538041935715
+    },
+    "print_bounds_mm": [
+      31.350792662861014,
+      37.048655637417944,
+      9.200005051263846
+    ],
+    "closed_bounds_mm": [
+      31.350792662861014,
+      18.587777877777775,
+      16.000000200000002
+    ],
+    "internal_supports_required": true
+  },
+  "bean-4": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 56.20948102751284,
+      "receiver": 50.89510533812541
+    },
+    "print_bounds_mm": [
+      34.00641257880772,
+      39.03409247682917,
+      9.703130459617102
+    ],
+    "closed_bounds_mm": [
+      34.00641257880772,
+      19.57551734137931,
+      17.0062502
+    ],
+    "internal_supports_required": true
+  },
+  "bean-5": {
+    "valid_solid": true,
+    "watertight_stl": true,
+    "closed_sink_clearance": true,
+    "snap_undercut": true,
+    "clip_min_surface_angle_from_bed_deg": {
+      "spring": 56.22426794976795,
+      "receiver": 50.85385598301727
+    },
+    "print_bounds_mm": [
+      36.38271736958447,
+      43.10690516211548,
+      10.444450325750694
+    ],
+    "closed_bounds_mm": [
+      36.38271736958447,
+      21.6100001,
+      18.488889088888886
+    ],
+    "internal_supports_required": true
+  }
+}
