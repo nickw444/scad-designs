@@ -60,5 +60,6 @@ uv run regen sonos-era-100-ceiling-mount --only views
 2. Move a helper to the project-family root only when multiple related projects consume it.
 3. Keep measured dimensions and documented Customizer controls in that entry point.
 4. Add a deterministic render target before publishing.
+5. Write STLs only. Print projects (`.3mf`) are set up by hand in Bambu Studio and committed as-is; builds never generate or edit them. After a rebuild, reload the STLs into the project. See [AGENTS.md](AGENTS.md).
 
 The initial rack geometry came from Spencer Owen's [10-Inch-Rack-OpenSCAD](https://github.com/spuder/10-Inch-Rack-OpenSCAD) project. It has been specialised and rewritten around these three designs, while retaining the upstream attribution and MIT license in `LICENSES/10-inch-rack-openscad-MIT.txt`.
