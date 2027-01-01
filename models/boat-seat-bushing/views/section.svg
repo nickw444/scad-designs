@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1200" viewBox="0 0 1500 1200">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="90" y="62" class="title">Boat seat bushing: section</text>
+<text x="90" y="93" class="subtitle">XZ section at 0 mm · dimensions measured from CAD</text>
+<style>.title{font:700 31px Arial,sans-serif;fill:#17324d}.subtitle{font:17px Arial,sans-serif;fill:#5b7084}.cut{fill:#dceaf4;stroke:#19466c;stroke-width:2;fill-rule:evenodd}.dim{stroke:#147c82;stroke-width:2;fill:none}.ext{stroke:#65a9ad;stroke-width:1.5}.dimtext{font:700 18px Arial,sans-serif;fill:#0b666b}.leader{stroke:#b45d33;stroke-width:2;fill:none}.leadertext{font:700 18px Arial,sans-serif;fill:#9a4923}.note{font:17px Arial,sans-serif;fill:#40566b}</style>
+<path class="cut" d="M 353.44,716.88 L 353.44,909.23 L 358.38,914.17 L 377.61,914.17 L 387.48,904.30 L 387.48,263.10 L 466.39,263.10 L 466.39,223.65 L 394.88,223.65 L 374.09,243.37 L 359.36,519.58 L 353.44,716.88 Z"/>
+<path class="cut" d="M 1141.62,914.17 L 1146.56,909.23 L 1146.56,716.88 L 1140.64,519.58 L 1125.91,243.38 L 1105.12,223.65 L 1033.61,223.65 L 1033.61,263.10 L 1112.52,263.10 L 1112.52,904.30 L 1122.39,914.17 L 1141.62,914.17 Z"/>
+<line class="ext" x1="353.44" y1="914.17" x2="353.44" y2="1072.00"/>
+<line class="ext" x1="1146.56" y1="914.17" x2="1146.56" y2="1072.00"/>
+<line class="dim" x1="353.44" y1="1072.00" x2="1146.56" y2="1072.00"/>
+<polygon fill="#147c82" points="353.44,1072.00 363.44,1076.00 363.44,1068.00"/>
+<polygon fill="#147c82" points="1146.56,1072.00 1136.56,1076.00 1136.56,1068.00"/>
+<text class="dimtext" text-anchor="middle" x="750.00" y="1063.00">body 80.40 mm</text>
+<line class="ext" x1="387.48" y1="776.06" x2="387.48" y2="776.06"/>
+<line class="ext" x1="1112.52" y1="776.06" x2="1112.52" y2="776.06"/>
+<line class="dim" x1="387.48" y1="776.06" x2="1112.52" y2="776.06"/>
+<polygon fill="#147c82" points="387.48,776.06 397.48,780.06 397.48,772.06"/>
+<polygon fill="#147c82" points="1112.52,776.06 1102.52,780.06 1102.52,772.06"/>
+<text class="dimtext" text-anchor="middle" x="750.00" y="767.06">bore 73.50 mm</text>
+<line class="ext" x1="466.39" y1="223.65" x2="466.39" y2="125.00"/>
+<line class="ext" x1="1033.61" y1="223.65" x2="1033.61" y2="125.00"/>
+<line class="dim" x1="466.39" y1="125.00" x2="1033.61" y2="125.00"/>
+<polygon fill="#147c82" points="466.39,125.00 476.39,129.00 476.39,121.00"/>
+<polygon fill="#147c82" points="1033.61,125.00 1023.61,129.00 1023.61,121.00"/>
+<text class="dimtext" text-anchor="middle" x="750.00" y="116.00">opening 57.50 mm</text>
+<line class="ext" x1="1146.56" y1="519.58" x2="1264.93" y2="519.58"/>
+<line class="ext" x1="1146.56" y1="223.65" x2="1264.93" y2="223.65"/>
+<line class="dim" x1="1264.93" y1="519.58" x2="1264.93" y2="223.65"/>
+<polygon fill="#147c82" points="1264.93,519.58 1268.93,509.58 1260.93,509.58"/>
+<polygon fill="#147c82" points="1264.93,223.65 1268.93,233.65 1260.93,233.65"/>
+<text class="dimtext" text-anchor="middle" transform="translate(1256.93 371.61) rotate(-90)">taper 30.00 mm</text>
+<line class="ext" x1="353.44" y1="914.17" x2="235.07" y2="914.17"/>
+<line class="ext" x1="353.44" y1="223.65" x2="235.07" y2="223.65"/>
+<line class="dim" x1="235.07" y1="914.17" x2="235.07" y2="223.65"/>
+<polygon fill="#147c82" points="235.07,914.17 239.07,904.17 231.07,904.17"/>
+<polygon fill="#147c82" points="235.07,223.65 239.07,233.65 231.07,233.65"/>
+<text class="dimtext" text-anchor="middle" transform="translate(227.07 568.91) rotate(-90)">height 70.00 mm</text>
+<text class="note" x="90" y="1112">Outside: 80.4 mm at 0, 80.4 mm at 20, 79.2 mm at 40, 76.0 mm at 70 mm up. The bore stays straight.</text>
+</svg>

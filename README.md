@@ -27,6 +27,7 @@ Model entry points own their measured dimensions, MakerWorld-facing parameters, 
 | [Flush tablet wall mount](https://makerworld.com/en/models/1693448-super-minimal-frameless-tablet-ipad-wall-mount#profileId-1795300) | `models/tablet-mount/tablet-mount.scad` | legacy, Australian, European/UK, and US housings with round/flat cable channels and matching cleats |
 | [Sonos Era 100 ceiling mount](https://makerworld.com/en/models/3456696-sonos-era-100-flush-recessed-ceiling-mount#profileId-3943980) | `models/sonos-era-100-ceiling-mount/build.py` | modular build123d parts, assembly, and measured views |
 | [Door relief vent](models/door-relief-vent/README.md) | `models/door-relief-vent/build.py` | parametric through-door louvre vent sized against a fan curve, CFD-optimised blades; default pair of one-piece 233 × 100 mm vents for 33–45 mm doors, six self-tapped M3 fixings each with recessed heads |
+| [Boat seat bushing](models/boat-seat-bushing/README.md) | `models/boat-seat-bushing/build.py` | slotted pivot bushing between a 73.3 mm seat post and an 80.8 mm seat tube, with the top 30 mm tapered for easier fitting; support-free |
 
 Open an entry point in OpenSCAD to use the Customizer. For numbered designs, choose `assembled` for previewing or export `panel` and `labels` separately for aligned multi-material parts.
 
