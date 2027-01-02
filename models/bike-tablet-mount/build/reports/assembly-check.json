@@ -1,0 +1,94 @@
+{
+  "loads": {
+    "mass_kg": 1.27,
+    "tilt_deg": 30.9,
+    "pitch_moment_Nm": 1.62,
+    "side_imbalance_Nm": -0.02,
+    "gate_force_N": 33.1,
+    "gate_force_pressed_N": 147.1,
+    "mount_stress_pressed_MPa": 7.5,
+    "droop_mm": 2.2,
+    "droop_pressed_mm": 9.8,
+    "screw_stress_loose_MPa": 5.7,
+    "crossbar_stress_pressed_MPa": 6.0,
+    "catch_release_N": 10.1,
+    "catch_strain_pct": 0.61
+  },
+  "tilt_deg": {
+    "low": 21.4,
+    "mid": 30.9,
+    "high": 39.9
+  },
+  "prints": {
+    "bar-mount": {
+      "size_mm": [
+        90.0,
+        241.0,
+        39.0
+      ],
+      "islands": 0,
+      "bridge_mm": 0.0,
+      "cantilever_mm": 1.6
+    },
+    "thumb-screw": {
+      "size_mm": [
+        24.6,
+        24.6,
+        34.0
+      ],
+      "islands": 0,
+      "bridge_mm": 0.0,
+      "cantilever_mm": 0.0
+    },
+    "tablet-cradle": {
+      "size_mm": [
+        250.7,
+        186.5,
+        17.9
+      ],
+      "islands": 0,
+      "bridge_mm": 0.0,
+      "cantilever_mm": 2.2
+    },
+    "phone-cradle": {
+      "size_mm": [
+        129.8,
+        95.2,
+        18.0
+      ],
+      "islands": 0,
+      "bridge_mm": 0.0,
+      "cantilever_mm": 0.0
+    },
+    "stem-gate-low": {
+      "size_mm": [
+        92.4,
+        46.2,
+        10.0
+      ],
+      "islands": 0,
+      "bridge_mm": 0.0,
+      "cantilever_mm": 0.0
+    },
+    "stem-gate-mid": {
+      "size_mm": [
+        92.4,
+        39.2,
+        10.0
+      ],
+      "islands": 0,
+      "bridge_mm": 0.0,
+      "cantilever_mm": 0.0
+    },
+    "stem-gate-high": {
+      "size_mm": [
+        92.4,
+        32.2,
+        10.0
+      ],
+      "islands": 0,
+      "bridge_mm": 0.0,
+      "cantilever_mm": 0.0
+    }
+  }
+}
