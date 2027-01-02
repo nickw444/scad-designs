@@ -11,10 +11,10 @@ It replaces a fan tray below the heatsink, where water running down the fins kil
 
 | Part | Quantity | Source |
 | --- | --- | --- |
-| `fan-mount.stl` | 2 | seewesty's mount from the link above, converted to mm and turned clips-up. Kept locally in `build/` but ignored by git, because the download carries no licence. If it's missing, download the original |
+| `fan-mount.stl` | 2 | `build/`; [seewesty's mount](https://makerworld.com/en/models/2161803-foxess-120mm-fan-mount-kh10-support), see [Credit](#credit) |
 | `hood.stl`, `front-cover.stl` | 1 each | `build/` |
 
-The hood is 246 mm wide and prints standing on its back wall, 152 mm tall, without supports. The front cover prints flat on its face. A brim is worthwhile in ASA. Use ASA, or PETG if it's shaded. The mount's author recommends PETG for the mounts, because ASA clips snapped. The original download is in metres, so if you use that and it loads tiny, scale it by 1000 (100000%).
+The hood is 246 mm wide and prints standing on its back wall, 152 mm tall, without supports. The front cover prints flat on its face. A brim is worthwhile in ASA. Use ASA, or PETG if it's shaded. The mount's author recommends PETG for the mounts, because ASA clips snapped. `foxess-kh10-fan-hood.3mf` is a Bambu Studio project with all the parts.
 
 ## Assemble
 
@@ -57,6 +57,10 @@ Nothing has been printed or fitted. Before printing the hood, clip on both mount
 - Both mounts fit edge to edge. The hood holds them at 120.1 mm centres.
 
 Clip grip in wind, and spray through the louvres, are untested.
+
+## Credit
+
+The fan mount is **[FoxESS 120mm fan mount (KH10 support)](https://makerworld.com/en/models/2161803-foxess-120mm-fan-mount-kh10-support) by seewesty**, also on [Printables](https://www.printables.com/model/1529880-foxess-120mm-fan-mount-kh10-support). `build/fan-mount.stl` is their geometry unchanged, only converted from metres to millimetres and turned clips-up for printing. It is also in the Bambu Studio project. It remains seewesty's work under the terms on their model page. The hood and front cover are original to this project.
 
 ## Rebuild
 
