@@ -60,7 +60,7 @@ Clip grip in wind, and spray through the louvres, are untested.
 
 ## Credit
 
-The fan mount is **[FoxESS 120mm fan mount (KH10 support)](https://makerworld.com/en/models/2161803-foxess-120mm-fan-mount-kh10-support) by seewesty**, also on [Printables](https://www.printables.com/model/1529880-foxess-120mm-fan-mount-kh10-support). `build/fan-mount.stl` is their geometry unchanged, only converted from metres to millimetres and turned clips-up for printing. It is also in the Bambu Studio project. It remains seewesty's work under the terms on their model page. The hood and front cover are original to this project.
+The fan mount is **[FoxESS 120mm fan mount (KH10 support)](https://makerworld.com/en/models/2161803-foxess-120mm-fan-mount-kh10-support) by seewesty**, also on [Printables](https://www.printables.com/model/1529880-foxess-120mm-fan-mount-kh10-support). `build/fan-mount.stl` is their geometry unchanged, only converted from metres to millimetres and turned clips-up for printing. It is also in the Bambu Studio project. It is licensed Creative Commons Attribution-ShareAlike (CC BY-SA), and the converted copy is shared under the same licence. The hood and front cover are original to this project.
 
 ## Rebuild
 
